@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Kit del senpai · Dojo Ikigai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#1E2A47;--oro:#B8862F;--oroc:#E3C98F;--fondo:#F4F5F2;--orot:#80590F;--gris:#4C566C;--linea:#D5D8D6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--azul);font:400 17px/1.6 Poppins,system-ui,sans-serif}
+.w{max-width:1060px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.2;margin:0;font-weight:600;text-wrap:balance}
+h2{font-size:32px;margin-bottom:12px}h3{font-size:22px}
+p,ul,ol,dl,dd{margin:0}b{font-weight:600}
+section{padding:64px 0;border-top:1px solid var(--linea)}
+.intro{max-width:680px;color:var(--gris);margin-bottom:32px}
+header{background:var(--azul);color:#fff;padding:32px 0 64px}
+header+main section:first-child{border-top:0}
+.marca{display:flex;justify-content:space-between;gap:16px;font-size:15px;color:var(--oroc);margin-bottom:64px}
+h1{font-size:clamp(44px,8vw,80px);font-weight:500;margin-bottom:20px}
+header p{font-size:20px;max-width:660px;color:#E4E7EE}
+
+.mapa{display:grid;grid-template-columns:1fr 2.3fr;gap:24px}
+.caja{background:#fff;padding:20px 22px;border-top:4px solid var(--oroc)}
+.caja span{display:block;font-size:15px;color:var(--gris);margin-top:4px}
+.caja.in{background:var(--azul);color:#fff;border-color:var(--oro);display:flex;flex-direction:column;justify-content:center}
+.caja.in span{color:#E4E7EE}
+.vias{display:grid;gap:24px}
+.via>p{margin-bottom:8px}
+.par{display:grid;grid-template-columns:1fr 24px 1fr;gap:8px;align-items:center}
+.par .caja{height:100%}
+.fl{text-align:center;color:var(--orot);font-size:22px}
+
+.etapa{display:grid;grid-template-columns:230px 1fr;gap:32px;padding:28px 0;border-top:1px solid var(--linea)}
+.etapa:last-child{padding-bottom:0}
+.etapa .pr{font-weight:600;color:var(--orot);margin-top:6px}
+.etapa .ti{font-size:15px;color:var(--gris)}
+.etapa .q{font-family:Lora,Georgia,serif;font-size:20px;margin-bottom:8px}
+.etapa .q+p{max-width:640px}
+
+.tabla{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:16px}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--linea);vertical-align:top}
+thead th{background:var(--azul);color:#fff;font-weight:600}
+tbody th{font-weight:500}
+td.n{color:var(--gris)}
+.num td{font-variant-numeric:tabular-nums}
+.comp{min-width:900px;table-layout:fixed}.comp th:first-child{width:23%}.pag{min-width:680px}.ind{min-width:560px}
+
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tres .caja p{margin-top:8px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.lista{list-style:none;padding:0;margin-top:14px}
+.lista li{padding:12px 0;border-top:1px solid var(--linea)}
+.mes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:40px}
+.mes .caja b{display:block;margin-top:8px;font-weight:500}
+.nota{max-width:720px;margin-top:20px}
+.pasos{padding-left:24px;max-width:760px}.pasos li{padding:7px 0 7px 8px}
+.pasos li::marker{font-weight:600;color:var(--orot)}
+footer{background:var(--azul);color:#E4E7EE;padding:36px 0;font-size:15px}
+@media(max-width:760px){
+ section{padding:48px 0}h2{font-size:27px}.marca{margin-bottom:44px}
+ .mapa,.etapa,.tres,.dos{grid-template-columns:1fr}
+ .etapa{gap:14px}.dos{gap:36px}.mes{grid-template-columns:1fr 1fr}
+ .par{grid-template-columns:1fr}.fl{transform:rotate(90deg);line-height:1}
+ .comp tbody th,.pag tbody th{position:sticky;left:0;background:#fff}.comp th:first-child{width:170px}
+ .tabla::before{content:"Desliza la tabla hacia los lados";display:block;font-size:15px;color:var(--gris);margin-bottom:8px;position:sticky;left:0}
+}
+@media print{section{padding:24px 0}.etapa,.caja,tr{break-inside:avoid}h2{break-after:avoid}.tabla{overflow:visible}.comp,.pag,.ind{min-width:0;font-size:12px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.mm{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.mm b{color:var(--orot)}.mm ul{list-style:none;padding:0;margin-top:6px;font-size:16px;line-height:1.5}.mm li{padding:6px 0}
+@media(max-width:760px){.mm{grid-template-columns:1fr;gap:18px}}
+.mm{margin-top:14px}
+.firma{margin-top:64px}.firma p{border-top:1px solid var(--azul);padding-top:8px}
+.camb .caja>b{display:block;margin-top:16px;font-size:15px;color:var(--orot)}
+.camb .caja p{margin-top:2px}.camb .lema{font-family:Lora,Georgia,serif;font-size:19px}
+.camb ul{list-style:none;padding:0}.camb li{padding:4px 0}
+@media(min-width:761px){.camb{grid-template-rows:repeat(10,auto);row-gap:0}.camb .caja{display:grid;grid-row:span 10;grid-template-rows:subgrid}}
+
+a{color:inherit}html{scroll-behavior:smooth}section{scroll-margin-top:0}
+.cal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}.cal .caja{text-decoration:none;display:block}.cal .caja p{margin-top:8px}.cal b{color:var(--orot)}.cal .caja:hover{border-color:var(--oro)}
+.campo{margin-top:24px}.campo label{display:block;font-weight:600}
+.ay,.ej{display:block;font-size:15px;color:var(--gris);margin-top:2px}
+.campo input,.campo textarea,.reg input{width:100%;font:inherit;color:var(--azul);background:#fff;border:1px solid #868E9C;border-radius:4px;padding:10px 12px;margin-top:8px}
+.campo textarea{resize:vertical;min-height:76px;field-sizing:content;display:block}
+:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.extra{margin-top:48px}.extra>p{max-width:720px;margin-top:8px}
+.calc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.calc .campo{margin-top:16px}
+.extra .res{font-family:Lora,Georgia,serif;font-size:22px;line-height:1.45;margin-top:20px}
+.ck{list-style:none;padding:0;margin-top:10px}.ck label{display:flex;gap:12px;padding:8px 0;align-items:flex-start;cursor:pointer}.ck input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--azul);flex:none}
+.hecho{margin-top:48px;background:#fff;padding:24px 28px;border-top:4px solid var(--oroc)}
+.regla{max-width:720px}.ind td.t{white-space:nowrap;font-variant-numeric:tabular-nums}
+.reg{min-width:760px}.reg td{padding:6px 8px}.reg input{margin:0;padding:8px 10px}.reg th:first-child{width:60px}.reg th:last-child{width:140px}
+.bot{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+button{font:600 16px Poppins,sans-serif;padding:13px 22px;border-radius:4px;border:1px solid var(--azul);background:var(--azul);color:#fff;cursor:pointer}button.s{background:transparent;color:var(--azul)}
+#est{margin-top:14px;min-height:27px}
+@media(max-width:760px){.cal,.calc{grid-template-columns:1fr}.calc{gap:0}.hecho{padding:20px}}
+@media print{.bot,#est,.tabla::before{display:none}.campo,.hecho,.extra{break-inside:avoid}section{break-before:page}main section:first-child{break-before:auto}.reg{min-width:0}.dos{gap:28px}}
+
+h4{font:600 17px Poppins,sans-serif;margin:24px 0 -8px}
+.reg select{width:100%;font:inherit;color:var(--azul);background:#fff;border:1px solid #868E9C;border-radius:4px;padding:8px 6px;height:44px}.reg input{height:44px}
+.reg tbody th{vertical-align:middle}.reg .ay{font-weight:400}.reg th:last-child{width:auto}
+.num6{min-width:900px}.num6 th:first-child{width:230px}.auto td{font-weight:600;padding:12px 16px;font-variant-numeric:tabular-nums}
+.rut th:first-child{width:150px}.rut th:last-child{width:170px}.con th:first-child{width:270px}.con th:last-child{width:140px}
+.lis{min-width:980px}.alu{min-width:1000px;font-size:15px}.lis th:last-child{width:165px}.alu th:nth-child(3){width:150px}.alu th:first-child{width:48px}.alu th,.alu td{padding-left:6px;padding-right:6px}.rev{white-space:nowrap;vertical-align:middle;font-weight:500}
+@media(max-width:760px){.num6 tbody th{position:sticky;left:0;background:#fff;z-index:1}.num6 th:first-child{width:150px}}
+@media print{.num6,.lis,.alu{min-width:0;font-size:12px}.reg input,.reg select{padding:4px;height:auto}}
+.reg.x3{min-width:640px}.reg.x5{min-width:820px}.reg.x6{min-width:940px}.reg.ancho1 th:first-child{width:170px}.reg.col2 th:first-child{width:250px}.reg.n1 th:first-child{width:60px}main .res{font-family:Lora,Georgia,serif;font-size:22px;line-height:1.45;margin-top:20px}.reg.x3 th:last-child,.reg.x5 th:last-child,.reg.x6 th:last-child{width:auto}.w70{width:110px}.w130{width:160px}
+td.auto1{font-weight:600;vertical-align:middle;font-variant-numeric:tabular-nums;white-space:nowrap}.reg input[type=checkbox]{width:22px;height:22px;display:block;margin:10px auto;accent-color:var(--azul)}
+@media print{@page{size:A4;margin:11mm}
+body{font-size:12.5px;line-height:1.45;background:#fff}header{padding:18px 0 24px}.marca{margin-bottom:22px}h1{font-size:40px;margin-bottom:8px}header p{font-size:15px}
+h2{font-size:23px;margin-bottom:6px}h3{font-size:16px;break-after:avoid}h4{font-size:13px;margin:12px 0 -4px}section{padding:16px 0!important;border:0}.intro{margin-bottom:12px}.w{padding:0 16px}
+.dos{grid-template-columns:1fr 1fr!important;gap:24px!important}.cal{grid-template-columns:repeat(4,1fr)!important;gap:10px;margin-top:10px}.calc{grid-template-columns:repeat(3,1fr)!important;gap:16px!important}.caja{padding:10px 12px}
+.campo{margin-top:11px}.ay,.ej{font-size:11px}.campo input,.campo textarea{padding:6px 8px;margin-top:4px}.campo textarea{min-height:50px;resize:none}.extra{margin-top:20px;break-inside:auto!important}.extra .res{font-size:15px;margin-top:10px}.extra .res+.ay{margin-top:2px}
+.tabla{margin-top:8px!important}table,.num6,.lis,.alu,.reg.x3,.reg.x5,.reg.x6{font-size:11.5px!important;min-width:0!important}th,td{padding:6px 8px!important}.reg td{padding:3px 5px!important}.reg input,.reg select{height:25px!important;padding:2px 5px!important}
+.reg input[type=checkbox]{width:14px!important;height:14px!important;margin:3px auto}.ck label{padding:3px 0;gap:8px}.ck input{width:14px;height:14px;margin:2px 0 0}.hecho{margin-top:18px;padding:10px 14px;border:1px solid var(--linea);border-top:3px solid var(--oroc)}.nota{margin-top:10px;max-width:none}
+.solo-web,.vacio-res,.vacio-res+.ay{display:none!important}select{appearance:none}select.vacio,input[type=date].vacio{color:transparent!important}input::-webkit-calendar-picker-indicator{display:none}footer{display:none}}
+@media(min-width:761px){.cal{grid-template-columns:repeat(3,1fr)}}@media print{.cal{grid-template-columns:repeat(3,1fr)!important}}@media print{@page{margin:8mm}.campo textarea{min-height:38px}.hecho{margin-top:12px}main .res{font-size:15px;margin-top:10px}}</style></head><body>
+<header><div class="w"><div class="marca"><span>Escuela Dojo Ikigai · Senpai</span><span>Diciembre 2026</span></div>
+<h1>Kit del senpai</h1><p>Tres hojas para guiar tu sala pequeña y ayudar a los que empiezan.</p></div></header>
+<main>
+<section><div class="w"><h2>Por dónde empezar</h2><p class="intro">Ser senpai no es dar clase. Es ayudar a que cada persona salga con un paso claro.</p>
+<div class="cal"><a class="caja" href="#papel"><b>Antes de empezar</b><p>Prepara tu historia y repasa tus límites.</p></a><a class="caja" href="#guia"><b>El día de la sala</b><p>Sigue la guía de 40 minutos.</p></a><a class="caja" href="#notas"><b>Al terminar</b><p>Escribe la nota a tu coach.</p></a></div>
+<p class="nota solo-web"><b>Se guarda solo</b> en este navegador y nadie más lo ve. Si cambias de móvil o pasas días sin entrar, puede borrarse: usa «Guardar copia» al terminar. De los alumnos, escribe solo el nombre de pila y nada delicado.</p></div></section>
+<section id="papel"><div class="w">
+  <h2>1. Tu papel</h2>
+  <p class="intro">Ayudas dentro de la sala. El coach lleva todo lo demás.</p>
+<h3>Lo que haces y lo que no</h3><div class="tabla" style="margin-top:16px"><table class="ind"><thead><tr><th scope="col"></th><th scope="col">Qué</th></tr></thead><tbody><tr><th scope="row">Haces</th><td>Guías una sala pequeña de 5 o 6 personas, una vez al mes.</td></tr><tr><th scope="row">Haces</th><td>Cuentas solo lo que ya has conseguido tú.</td></tr><tr><th scope="row">Haces</th><td>Escribes una nota breve al coach al terminar.</td></tr><tr><th scope="row">No haces</th><td>Sesiones 1 a 1 ni mensajes por privado.</td></tr><tr><th scope="row">No haces</th><td>Hablar de precios ni vender tus servicios.</td></tr><tr><th scope="row">No haces</th><td>Contar fuera lo que se dice en la sala.</td></tr></tbody></table></div><div class="extra"><h3>Tu historia en 2 minutos</h3><div class="dos campos"><div><div class="campo"><label for="y-a">Dónde estabas</label><textarea id="y-a" data-k rows="2"></textarea></div>
+<div class="campo"><label for="y-h">Qué hiciste</label><span class="ay">Los pasos, no solo el resultado.</span><textarea id="y-h" data-k rows="2"></textarea></div>
+</div><div><div class="campo"><label for="y-c">Qué conseguiste</label><span class="ay">Con datos reales. No prometas que a otros les pasará igual.</span><textarea id="y-c" data-k rows="2"></textarea></div>
+<div class="campo"><label for="y-e">En qué te equivocaste</label><span class="ay">Es lo que más ayuda a quien empieza.</span><textarea id="y-e" data-k rows="2"></textarea></div>
+</div></div></div><div class="extra"><h3>¿Qué dirías?</h3><p>Escribe tu respuesta con tus palabras y repásala con el coach.</p><div class="dos campos"><div><div class="campo"><label for="v-1">Te preguntan cuánto cuesta la siguiente etapa</label><span class="ay">Eso lo lleva el equipo. Dile que se lo pregunte a su coach.</span><textarea id="v-1" data-k rows="2"></textarea></div>
+<div class="campo"><label for="v-2">Te piden ayuda por privado</label><span class="ay">Que lo traiga a la sala o se lo diga a su coach.</span><textarea id="v-2" data-k rows="2"></textarea></div>
+</div><div><div class="campo"><label for="v-3">Te preguntan algo que no has vivido</label><span class="ay">«No lo sé». Lo apuntas para la puesta en común.</span><textarea id="v-3" data-k rows="2"></textarea></div>
+<div class="campo"><label for="v-4">Alguien se queja del Dojo</label><span class="ay">Escuchas, no discutes y se lo cuentas al coach ese mismo día.</span><textarea id="v-4" data-k rows="2"></textarea></div>
+</div></div></div>
+  <div class="hecho"><h3>Está hecho cuando…</h3><ul class="ck"><li><label><input type="checkbox" id="papel-h0" data-k> <span>Has contado tu historia en menos de 2 minutos.</span></label></li><li><label><input type="checkbox" id="papel-h1" data-k> <span>Has repasado las cuatro situaciones con el coach.</span></label></li><li><label><input type="checkbox" id="papel-h2" data-k> <span>El coach te acompaña en tu primera sala.</span></label></li></ul></div>
+</div></section>
+<section id="guia"><div class="w">
+  <h2>2. Guía de la sala</h2>
+  <p class="intro">40 minutos, con un turno para cada persona.</p>
+<h3>La sala, minuto a minuto</h3><div class="tabla" style="margin-top:16px"><table class="ind"><thead><tr><th scope="col">Tiempo</th><th scope="col">Qué haces</th><th scope="col">Cómo</th></tr></thead><tbody><tr><th scope="row">3 min</th><td>Abrir</td><td>Te presentas y recuerdas que lo que se cuenta se queda aquí.</td></tr><tr><th scope="row">2 min</th><td>Repartir el tiempo</td><td>«Tenemos unos 5 minutos cada uno. Aviso cuando quede uno».</td></tr><tr><th scope="row">30 min</th><td>Un turno por persona</td><td>Cuenta qué le pasa, el grupo pregunta y sale con un paso.</td></tr><tr><th scope="row">3 min</th><td>Compromisos</td><td>Cada uno dice qué hará y qué día.</td></tr><tr><th scope="row">2 min</th><td>Elegir una duda</td><td>La que más sirva a todos, para la puesta en común.</td></tr></tbody></table></div><p class="nota"><b>Pregunta antes de aconsejar.</b> Si hablas más que ellos, ya no es su sala.</p><div class="extra"><h3>Preguntas que ayudan</h3><div class="tabla" style="margin-top:16px"><table class="ind"><thead><tr><th scope="col">Para</th><th scope="col">Pregunta</th></tr></thead><tbody><tr><th scope="row">Entender</th><td>«¿Qué ha pasado exactamente?»</td></tr><tr><th scope="row">Concretar</th><td>«¿Cuántas veces lo has hecho esta semana?»</td></tr><tr><th scope="row">Desbloquear</th><td>«¿Qué es lo más pequeño que podrías hacer mañana?»</td></tr><tr><th scope="row">Cerrar</th><td>«¿Qué día lo vas a hacer?»</td></tr></tbody></table></div></div><div class="extra"><h3>Si pasa algo de esto</h3><div class="tabla" style="margin-top:16px"><table class="ind"><thead><tr><th scope="col">Situación</th><th scope="col">Qué dices o haces</th></tr></thead><tbody><tr><th scope="row">Alguien ocupa todo el tiempo</th><td>«Me quedo con esto. Damos paso a [nombre] y, si sobra tiempo, volvemos».</td></tr><tr><th scope="row">Alguien no habla</th><td>«[Nombre], ¿cómo lo ves tú?» Si no quiere, no insistas.</td></tr><tr><th scope="row">Hay un roce</th><td>«Vamos a dejarlo aquí». Cambias de turno y avisas al coach.</td></tr><tr><th scope="row">Alguien lo está pasando mal</th><td>Escuchas, no haces de terapeuta y avisas al coach ese mismo día.</td></tr></tbody></table></div></div><div class="extra"><h3>Antes de entrar</h3><ul class="ck"><li><label><input type="checkbox" id="x-a0" data-k> <span>Sé el tema y el enlace de hoy.</span></label></li><li><label><input type="checkbox" id="x-a1" data-k> <span>Tengo algo para medir el tiempo.</span></label></li><li><label><input type="checkbox" id="x-a2" data-k> <span>He repasado la nota de la sala anterior.</span></label></li></ul></div>
+  <div class="hecho"><h3>Está hecho cuando…</h3><ul class="ck"><li><label><input type="checkbox" id="guia-h0" data-k> <span>Todos han tenido su turno.</span></label></li><li><label><input type="checkbox" id="guia-h1" data-k> <span>Cada uno sale con un paso y un día.</span></label></li><li><label><input type="checkbox" id="guia-h2" data-k> <span>Has terminado a tiempo.</span></label></li></ul></div>
+</div></section>
+<section id="notas"><div class="w">
+  <h2>3. Tus notas al coach</h2>
+  <p class="intro">Cinco minutos, el mismo día de la sala.</p>
+<div class="extra"><h3>Sala 1</h3><div class="calc"><div class="campo"><label for="n-f1">Fecha</label><input type="date" id="n-f1" data-k></div><div class="campo"><label for="n-p1">Cuántas personas</label><input type="number" min="0" inputmode="decimal" id="n-p1" data-k></div>
+<div class="campo"><label for="n-t1">Tema</label><input type="text" id="n-t1" data-k></div>
+</div><div class="dos campos"><div><div class="campo"><label for="n-b1">Qué ha funcionado</label><textarea id="n-b1" data-k rows="2"></textarea></div>
+<div class="campo"><label for="n-d1">La duda que más se repite</label><textarea id="n-d1" data-k rows="2"></textarea></div>
+</div><div><div class="campo"><label for="n-a1">Quién necesita que le escriba su coach</label><span class="ay">Nombre de pila y motivo, en una línea.</span><textarea id="n-a1" data-k rows="2"></textarea></div>
+<div class="campo"><label for="n-m1">Qué haré distinto la próxima vez</label><textarea id="n-m1" data-k rows="2"></textarea></div>
+</div></div></div><div class="extra"><h3>Sala 2</h3><div class="calc"><div class="campo"><label for="n-f2">Fecha</label><input type="date" id="n-f2" data-k></div><div class="campo"><label for="n-p2">Cuántas personas</label><input type="number" min="0" inputmode="decimal" id="n-p2" data-k></div>
+<div class="campo"><label for="n-t2">Tema</label><input type="text" id="n-t2" data-k></div>
+</div><div class="dos campos"><div><div class="campo"><label for="n-b2">Qué ha funcionado</label><textarea id="n-b2" data-k rows="2"></textarea></div>
+<div class="campo"><label for="n-d2">La duda que más se repite</label><textarea id="n-d2" data-k rows="2"></textarea></div>
+</div><div><div class="campo"><label for="n-a2">Quién necesita que le escriba su coach</label><span class="ay">Nombre de pila y motivo, en una línea.</span><textarea id="n-a2" data-k rows="2"></textarea></div>
+<div class="campo"><label for="n-m2">Qué haré distinto la próxima vez</label><textarea id="n-m2" data-k rows="2"></textarea></div>
+</div></div></div><div class="extra"><h3>Sala 3</h3><div class="calc"><div class="campo"><label for="n-f3">Fecha</label><input type="date" id="n-f3" data-k></div><div class="campo"><label for="n-p3">Cuántas personas</label><input type="number" min="0" inputmode="decimal" id="n-p3" data-k></div>
+<div class="campo"><label for="n-t3">Tema</label><input type="text" id="n-t3" data-k></div>
+</div><div class="dos campos"><div><div class="campo"><label for="n-b3">Qué ha funcionado</label><textarea id="n-b3" data-k rows="2"></textarea></div>
+<div class="campo"><label for="n-d3">La duda que más se repite</label><textarea id="n-d3" data-k rows="2"></textarea></div>
+</div><div><div class="campo"><label for="n-a3">Quién necesita que le escriba su coach</label><span class="ay">Nombre de pila y motivo, en una línea.</span><textarea id="n-a3" data-k rows="2"></textarea></div>
+<div class="campo"><label for="n-m3">Qué haré distinto la próxima vez</label><textarea id="n-m3" data-k rows="2"></textarea></div>
+</div></div></div><div class="extra"><h3>Tus números</h3><p>Tú también sigues avanzando. Apúntalos el último viernes de cada mes.</p><div class="tabla" style="margin-top:16px"><table class="reg x5 ancho1"><thead><tr><th scope="col"></th><th scope="col">Ingresos (€)</th><th scope="col">Gastos (€)</th><th scope="col">Beneficio</th><th scope="col">Alumnos activos</th></tr></thead><tbody><tr><th scope="row">Mes 1</th><td><input type="number" min="0" inputmode="decimal" id="q-i1" data-k aria-label="Ingresos, mes 1" value=""></td><td><input type="number" min="0" inputmode="decimal" id="q-g1" data-k aria-label="Gastos, mes 1" value=""></td><td class="auto1" id="q-b1">–</td><td><input type="number" min="0" inputmode="decimal" id="q-u1" data-k aria-label="Alumnos activos, mes 1" value=""></td></tr><tr><th scope="row">Mes 2</th><td><input type="number" min="0" inputmode="decimal" id="q-i2" data-k aria-label="Ingresos, mes 2" value=""></td><td><input type="number" min="0" inputmode="decimal" id="q-g2" data-k aria-label="Gastos, mes 2" value=""></td><td class="auto1" id="q-b2">–</td><td><input type="number" min="0" inputmode="decimal" id="q-u2" data-k aria-label="Alumnos activos, mes 2" value=""></td></tr><tr><th scope="row">Mes 3</th><td><input type="number" min="0" inputmode="decimal" id="q-i3" data-k aria-label="Ingresos, mes 3" value=""></td><td><input type="number" min="0" inputmode="decimal" id="q-g3" data-k aria-label="Gastos, mes 3" value=""></td><td class="auto1" id="q-b3">–</td><td><input type="number" min="0" inputmode="decimal" id="q-u3" data-k aria-label="Alumnos activos, mes 3" value=""></td></tr></tbody></table></div></div>
+  <div class="hecho"><h3>Está hecho cuando…</h3><ul class="ck"><li><label><input type="checkbox" id="notas-h0" data-k> <span>Has ayudado en las 3 salas del trimestre.</span></label></li><li><label><input type="checkbox" id="notas-h1" data-k> <span>Has enviado las 3 notas.</span></label></li><li><label><input type="checkbox" id="notas-h2" data-k> <span>Has apuntado tus números los 3 meses.</span></label></li></ul></div>
+</div></section>
+
+<section class="solo-web"><div class="w"><h2>Guarda tu kit</h2><p class="intro">Envía la nota a tu coach el mismo día de cada sala.</p>
+<div class="bot"><button type="button" id="b-copiar">Copiar mis respuestas</button><button type="button" class="s" id="b-pdf">Imprimir o guardar en PDF</button><button type="button" class="s" id="b-guardar">Guardar copia</button><button type="button" class="s" id="b-recuperar">Recuperar copia</button><input type="file" id="f-copia" accept=".json,application/json" hidden></div><p id="est" role="status"></p></div></section>
+</main><footer><div class="w">Escuela Dojo Ikigai</div></footer>
+<script>
+const K='kit-senpai-ikigai-v1',$=i=>document.getElementById(i),cs=[...document.querySelectorAll('[data-k]')];let d={},ok=true;
+try{d=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){ok=false}
+cs.forEach(c=>{if(c.id in d)c.type==='checkbox'?c.checked=d[c.id]:c.value=d[c.id]});
+const alto=c=>{if(c.tagName==='TEXTAREA'&&!CSS.supports('field-sizing','content')){c.style.height='auto';c.style.height=c.scrollHeight+2+'px'}};
+const eu=n=>n.toLocaleString('es-ES',{maximumFractionDigits:1,useGrouping:'always'})+' €',val=i=>$(i).value===''?null:+$(i).value;
+function pinta(){
+
+ for(let k=1;k<4;k++){const a=val('q-i'+k),g=val('q-g'+k);$('q-b'+k).textContent=a===null||g===null?'–':eu(a-g)}
+}
+function vacios(){cs.forEach(c=>c.classList.toggle('vacio',c.value===''));document.querySelectorAll('.res').forEach(x=>x.classList.toggle('vacio-res',/^(Rellena|Apunta|Marca)/.test(x.textContent)))}
+function guarda(){cs.forEach(c=>d[c.id]=c.type==='checkbox'?c.checked:c.value);try{localStorage.setItem(K,JSON.stringify(d))}catch(e){ok=false}if(!ok)$('est').textContent='Este navegador no guarda los cambios. Copia tus respuestas antes de cerrar.'}
+document.addEventListener('input',e=>{if(e.target.matches('[data-k]')){alto(e.target);guarda();pinta();vacios()}});
+cs.forEach(alto);pinta();vacios();addEventListener("beforeprint",()=>cs.forEach(alto));document.fonts&&document.fonts.ready.then(()=>cs.forEach(alto));
+function texto(){let t='KIT DEL SENPAI\n';document.querySelectorAll('main section[id]').forEach(s=>{t+='\n'+s.querySelector('h2').textContent.toUpperCase()+'\n';
+ s.querySelectorAll('.campo,.reg,.ck label').forEach(c=>{
+  if(c.matches('.campo'))t+=c.querySelector('label').textContent+': '+(c.querySelector('[data-k]').value.trim()||'pendiente')+'\n';
+  else if(c.matches('.reg')){const h=[...c.querySelectorAll('thead th')].map(x=>x.textContent);c.querySelectorAll('tbody tr').forEach(r=>{const x=[...r.children].slice(1).map((td,i)=>{const e=td.querySelector('[data-k]'),y=e?(e.type==='checkbox'?(e.checked?'sí':''):e.value.trim()):td.textContent.trim();return y&&y!=='–'?h[i+1]+': '+y:''}).filter(Boolean);if(x.length)t+=r.querySelector('th').firstChild.textContent+' | '+x.join(' · ')+'\n'})}
+  else t+=(c.querySelector('input').checked?'[hecho] ':'[pendiente] ')+c.textContent.trim()+'\n'});
+ s.querySelectorAll('.res').forEach(r=>t+=r.textContent+'\n')});return t}
+$('b-copiar').onclick=async()=>{const t=texto();let bien=false;try{await navigator.clipboard.writeText(t);bien=true}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();bien=document.execCommand('copy');a.remove()}$('est').textContent=bien?'Copiado. Pégalo en el mensaje para tu coach.':'No se ha podido copiar. Guarda el kit en PDF.'};
+$('b-pdf').onclick=()=>print();
+const aviso=t=>$('est').textContent=t;
+$('b-guardar').onclick=()=>{guarda();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({kit:K,fecha:new Date().toISOString(),datos:d})],{type:'application/json'}));a.download='mi-'+K.replace(/-ikigai-v1$/,'')+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);aviso('Copia guardada en tus descargas. Consérvala para recuperar tus respuestas.')};
+$('b-recuperar').onclick=()=>$('f-copia').click();
+$('f-copia').onchange=async e=>{const f=e.target.files[0];if(!f)return;let j;try{j=JSON.parse(await f.text())}catch(x){}e.target.value='';
+ if(!j||!j.datos||typeof j.datos!=='object')return aviso('Ese archivo no es una copia de este kit.');
+ if(j.kit!==K)return aviso('Esa copia es de otro kit.');
+ if(cs.some(c=>c.type==='checkbox'?c.checked!==c.defaultChecked:c.tagName==='SELECT'?c.selectedIndex>0:c.value!==c.defaultValue)&&!confirm('Se cambiará lo que hay escrito ahora por lo de la copia. ¿Seguimos?'))return;
+ cs.forEach(c=>{if(c.id in j.datos)c.type==='checkbox'?c.checked=!!j.datos[c.id]:c.value=j.datos[c.id]});cs.forEach(alto);pinta();vacios();guarda();if(ok)aviso('Tus respuestas están recuperadas.')};
+</script></body></html>
